@@ -1,0 +1,1001 @@
+Response_ID,Age,Gender,Department,Feedback,Expected_Sentiment
+1,35,Male,Sales,The service was poor and the staff were not helpful.,Negative
+2,52,Male,IT,I am very satisfied with the quality and overall experience.,Positive
+3,31,Male,IT,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+4,59,Prefer not to say,IT,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+5,35,Male,Sales,Good quality and excellent value for money. This feedback is about the service I received.,Positive
+6,27,Male,Education,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+7,40,Female,IT,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+8,47,Prefer not to say,Customer Support,The service was excellent and the staff were very helpful.,Positive
+9,53,Female,Hospitality,"The quality was neither good nor bad. Overall, I appreciate the experience.",Neutral
+10,30,Prefer not to say,Customer Support,The facilities were dirty and the experience was frustrating. This feedback is about the service I received.,Negative
+11,23,Male,Customer Support,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+12,41,Male,Education,Good quality and excellent value for money.,Positive
+13,59,Male,IT,Amazing support and quick response. I would recommend it.,Positive
+14,33,Male,Healthcare,I am dissatisfied because the response was very late.,Negative
+15,38,Male,Sales,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+16,35,Male,Sales,The staff provided the information I requested. I experienced this during the last month.,Neutral
+17,38,Male,Hospitality,I used the product for a short time and have no further comments.,Neutral
+18,34,Male,Sales,Bad quality and poor value for money. This is based on my recent visit.,Negative
+19,55,Female,IT,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+20,50,Female,Customer Support,"The product is useful, reliable, and easy to use. This is based on my recent visit.",Positive
+21,58,Male,Hospitality,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+22,42,Prefer not to say,Healthcare,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+23,25,Prefer not to say,IT,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+24,36,Female,Sales,"The facilities were dirty and the experience was frustrating. Overall, I appreciate the experience.",Negative
+25,29,Prefer not to say,Customer Support,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+26,50,Prefer not to say,Sales,I have no strong opinion about the service.,Neutral
+27,51,Male,IT,"Great experience, everything was smooth and well organized. This feedback is about the service I received.",Positive
+28,41,Female,Sales,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+29,23,Prefer not to say,Healthcare,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+30,26,Prefer not to say,Healthcare,The service is acceptable but could be improved. This is based on my recent visit.,Neutral
+31,51,Prefer not to say,Healthcare,The product has standard features and performs as described. I am sharing my honest feedback.,Neutral
+32,30,Prefer not to say,Education,The service is acceptable but could be improved.,Neutral
+33,51,Female,Customer Support,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+34,19,Prefer not to say,IT,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+35,22,Prefer not to say,Hospitality,"The product is useful, reliable, and easy to use. Overall, I appreciate the experience.",Positive
+36,39,Male,IT,"I am very satisfied with the quality and overall experience. Overall, I appreciate the experience.",Positive
+37,52,Male,Hospitality,Good quality and excellent value for money. This is based on my recent visit.,Positive
+38,48,Male,Healthcare,I used the product for a short time and have no further comments. This feedback is about the service I received.,Neutral
+39,24,Prefer not to say,Healthcare,"The process was completed within the expected time. Overall, I appreciate the experience.",Neutral
+40,21,Prefer not to say,Hospitality,"The team was friendly, professional, and supportive. I experienced this during the last month.",Positive
+41,43,Prefer not to say,Education,"The experience was okay, with some good and some average points. Overall, I appreciate the experience.",Neutral
+42,30,Male,IT,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+43,35,Female,Sales,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+44,53,Male,Customer Support,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+45,23,Male,Sales,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+46,43,Male,Sales,Good quality and excellent value for money. This is based on my recent visit.,Positive
+47,47,Female,Healthcare,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+48,49,Male,Sales,I am dissatisfied because the response was very late.,Negative
+49,52,Male,Hospitality,The service was excellent and the staff were very helpful. This feedback is about the service I received.,Positive
+50,48,Prefer not to say,IT,The service was excellent and the staff were very helpful. This feedback is about the service I received.,Positive
+51,29,Male,IT,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+52,25,Prefer not to say,Sales,"The product is useful, reliable, and easy to use. I experienced this during the last month.",Positive
+53,23,Female,Hospitality,The service was poor and the staff were not helpful. This feedback is about the service I received.,Negative
+54,34,Male,Hospitality,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+55,43,Male,Hospitality,The product is difficult to use and does not work properly. I am sharing my honest feedback.,Negative
+56,22,Male,Healthcare,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+57,22,Prefer not to say,Sales,"The experience was worse than expected. Very unhappy. Overall, I appreciate the experience.",Negative
+58,22,Male,Education,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+59,37,Prefer not to say,Hospitality,Good quality and excellent value for money. This feedback is about the service I received.,Positive
+60,60,Male,Sales,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+61,53,Male,Education,I am very satisfied with the quality and overall experience.,Positive
+62,39,Male,Hospitality,"The product is useful, reliable, and easy to use.",Positive
+63,49,Female,Customer Support,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+64,20,Male,Education,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+65,46,Prefer not to say,Hospitality,Terrible support. I would not recommend this service. This is based on my recent visit.,Negative
+66,22,Prefer not to say,Sales,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+67,53,Male,Healthcare,The facilities were dirty and the experience was frustrating. This feedback is about the service I received.,Negative
+68,20,Female,Sales,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+69,53,Female,IT,I am disappointed with the quality and overall experience. I am sharing my honest feedback.,Negative
+70,29,Female,Customer Support,The product is difficult to use and does not work properly. This is based on my recent visit.,Negative
+71,60,Prefer not to say,Sales,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+72,20,Female,Sales,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+73,37,Male,Sales,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+74,39,Female,Customer Support,"The product is useful, reliable, and easy to use. I experienced this during the last month.",Positive
+75,59,Prefer not to say,Healthcare,I have no strong opinion about the service. I am sharing my honest feedback.,Neutral
+76,19,Male,Education,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+77,24,Prefer not to say,Healthcare,"Amazing support and quick response. I would recommend it. Overall, I appreciate the experience.",Positive
+78,56,Prefer not to say,Customer Support,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+79,34,Male,Hospitality,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+80,60,Male,Education,I love the service because it is fast and convenient. This feedback is about the service I received.,Positive
+81,38,Prefer not to say,Customer Support,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+82,37,Prefer not to say,Healthcare,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+83,26,Male,Healthcare,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+84,29,Prefer not to say,IT,The team was rude and did not solve my problem.,Negative
+85,37,Female,Sales,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+86,59,Female,Healthcare,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+87,48,Prefer not to say,Sales,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+88,60,Prefer not to say,IT,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+89,37,Male,Sales,"The product is useful, reliable, and easy to use.",Positive
+90,48,Prefer not to say,Customer Support,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+91,42,Female,Healthcare,The experience was worse than expected. Very unhappy. This is based on my recent visit.,Negative
+92,45,Male,Sales,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+93,21,Prefer not to say,Sales,The service is acceptable but could be improved. I experienced this during the last month.,Neutral
+94,26,Female,Hospitality,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+95,38,Female,IT,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+96,53,Female,Sales,The service is acceptable but could be improved. I experienced this during the last month.,Neutral
+97,34,Male,Hospitality,Bad quality and poor value for money. I experienced this during the last month.,Negative
+98,58,Male,Education,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+99,35,Female,Education,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+100,27,Male,Healthcare,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+101,44,Female,Education,"The product is difficult to use and does not work properly. Overall, I appreciate the experience.",Negative
+102,31,Female,Healthcare,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+103,19,Prefer not to say,Healthcare,I used the product for a short time and have no further comments.,Neutral
+104,42,Female,IT,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+105,32,Female,Sales,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+106,42,Female,Hospitality,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+107,28,Female,Sales,The team was rude and did not solve my problem.,Negative
+108,43,Prefer not to say,IT,"The service is acceptable but could be improved. Overall, I appreciate the experience.",Neutral
+109,45,Male,Healthcare,I am disappointed with the quality and overall experience.,Negative
+110,38,Male,Healthcare,Amazing support and quick response. I would recommend it. I experienced this during the last month.,Positive
+111,44,Female,Customer Support,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+112,40,Male,Hospitality,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+113,33,Male,Customer Support,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+114,48,Prefer not to say,Customer Support,The product is difficult to use and does not work properly. This is based on my recent visit.,Negative
+115,34,Female,Sales,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+116,37,Male,IT,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+117,42,Female,Hospitality,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+118,58,Male,Customer Support,The experience exceeded my expectations. Very happy.,Positive
+119,56,Male,IT,Terrible support. I would not recommend this service.,Negative
+120,45,Prefer not to say,Education,The facilities were dirty and the experience was frustrating. This feedback is about the service I received.,Negative
+121,44,Female,Customer Support,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+122,47,Prefer not to say,Sales,The facilities were clean and the experience was wonderful.,Positive
+123,35,Prefer not to say,IT,I love the service because it is fast and convenient.,Positive
+124,55,Female,Education,Bad quality and poor value for money. I experienced this during the last month.,Negative
+125,46,Male,Healthcare,"The experience was okay, with some good and some average points. I am sharing my honest feedback.",Neutral
+126,19,Female,Education,The team was rude and did not solve my problem. I am sharing my honest feedback.,Negative
+127,34,Female,Education,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+128,18,Prefer not to say,Sales,I have no strong opinion about the service. This feedback is about the service I received.,Neutral
+129,53,Male,Hospitality,"The team was friendly, professional, and supportive. I experienced this during the last month.",Positive
+130,19,Male,Education,Bad quality and poor value for money. I experienced this during the last month.,Negative
+131,60,Prefer not to say,Education,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+132,45,Prefer not to say,IT,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+133,37,Female,Sales,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+134,25,Prefer not to say,IT,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+135,31,Prefer not to say,Healthcare,The product has standard features and performs as described. This is based on my recent visit.,Neutral
+136,56,Female,Customer Support,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+137,41,Male,Education,I have no strong opinion about the service. This is based on my recent visit.,Neutral
+138,35,Male,Customer Support,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+139,49,Male,Customer Support,"The process was slow, confusing, and badly organized.",Negative
+140,46,Female,Sales,Bad quality and poor value for money. I experienced this during the last month.,Negative
+141,25,Male,Healthcare,I have no strong opinion about the service. I experienced this during the last month.,Neutral
+142,21,Male,Sales,The experience was worse than expected. Very unhappy.,Negative
+143,33,Male,IT,"I have no strong opinion about the service. Overall, I appreciate the experience.",Neutral
+144,57,Male,IT,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+145,55,Female,Education,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+146,24,Male,Hospitality,The service was poor and the staff were not helpful. This feedback is about the service I received.,Negative
+147,33,Male,IT,I am very satisfied with the quality and overall experience. This is based on my recent visit.,Positive
+148,46,Prefer not to say,IT,The service was excellent and the staff were very helpful. I experienced this during the last month.,Positive
+149,36,Prefer not to say,Education,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+150,32,Female,Hospitality,"Bad quality and poor value for money. Overall, I appreciate the experience.",Negative
+151,25,Prefer not to say,Sales,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+152,22,Male,Sales,Terrible support. I would not recommend this service. This is based on my recent visit.,Negative
+153,54,Female,Healthcare,The experience was worse than expected. Very unhappy.,Negative
+154,43,Female,IT,Amazing support and quick response. I would recommend it.,Positive
+155,56,Male,Healthcare,"Bad quality and poor value for money. Overall, I appreciate the experience.",Negative
+156,19,Male,Sales,The experience was worse than expected. Very unhappy. I am sharing my honest feedback.,Negative
+157,19,Prefer not to say,Education,I used the product for a short time and have no further comments. This feedback is about the service I received.,Neutral
+158,51,Prefer not to say,Healthcare,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+159,45,Prefer not to say,Healthcare,The product has standard features and performs as described. This feedback is about the service I received.,Neutral
+160,44,Female,Education,The experience was normal and nothing unusual happened. I am sharing my honest feedback.,Neutral
+161,44,Prefer not to say,Healthcare,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+162,20,Female,Customer Support,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+163,43,Prefer not to say,Customer Support,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+164,44,Male,Sales,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+165,58,Female,Customer Support,The experience was worse than expected. Very unhappy. I experienced this during the last month.,Negative
+166,36,Female,Hospitality,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+167,56,Male,Hospitality,The service was poor and the staff were not helpful.,Negative
+168,53,Female,Customer Support,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+169,25,Prefer not to say,Sales,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+170,35,Female,Healthcare,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+171,53,Male,Healthcare,The process was completed within the expected time. I experienced this during the last month.,Neutral
+172,26,Male,Education,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+173,50,Female,Customer Support,The team was rude and did not solve my problem. I am sharing my honest feedback.,Negative
+174,55,Prefer not to say,Healthcare,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+175,48,Female,Education,The experience was normal and nothing unusual happened. This feedback is about the service I received.,Neutral
+176,47,Female,Sales,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+177,42,Male,Healthcare,The process was completed within the expected time. This feedback is about the service I received.,Neutral
+178,42,Female,Hospitality,Good quality and excellent value for money.,Positive
+179,20,Male,IT,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+180,46,Male,IT,"The staff provided the information I requested. Overall, I appreciate the experience.",Neutral
+181,27,Female,Hospitality,The service was average and met my basic expectations.,Neutral
+182,34,Female,IT,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+183,52,Female,Education,I am disappointed with the quality and overall experience. I am sharing my honest feedback.,Negative
+184,20,Prefer not to say,Customer Support,Bad quality and poor value for money. This feedback is about the service I received.,Negative
+185,23,Female,Customer Support,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+186,28,Prefer not to say,Education,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+187,21,Female,Education,The service was average and met my basic expectations. I am sharing my honest feedback.,Neutral
+188,51,Female,IT,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+189,29,Male,IT,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+190,33,Female,IT,I used the product for a short time and have no further comments.,Neutral
+191,34,Female,Education,Good quality and excellent value for money.,Positive
+192,52,Male,Customer Support,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+193,37,Prefer not to say,Healthcare,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+194,30,Female,Healthcare,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+195,40,Prefer not to say,Education,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+196,60,Female,Education,"I have no strong opinion about the service. Overall, I appreciate the experience.",Neutral
+197,49,Female,Sales,The service was excellent and the staff were very helpful. This feedback is about the service I received.,Positive
+198,58,Male,IT,The facilities were dirty and the experience was frustrating. This is based on my recent visit.,Negative
+199,24,Prefer not to say,Hospitality,"Great experience, everything was smooth and well organized.",Positive
+200,55,Female,Hospitality,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+201,44,Male,Sales,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+202,51,Prefer not to say,Education,I love the service because it is fast and convenient. I am sharing my honest feedback.,Positive
+203,36,Prefer not to say,Education,I have no strong opinion about the service. I experienced this during the last month.,Neutral
+204,27,Male,Hospitality,"The experience was normal and nothing unusual happened. Overall, I appreciate the experience.",Neutral
+205,41,Male,Healthcare,The team was rude and did not solve my problem. This feedback is about the service I received.,Negative
+206,47,Female,Hospitality,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+207,42,Prefer not to say,Education,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+208,19,Prefer not to say,IT,"The product is useful, reliable, and easy to use. I experienced this during the last month.",Positive
+209,59,Male,Hospitality,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+210,44,Male,Sales,I have no strong opinion about the service.,Neutral
+211,49,Male,Customer Support,The service was excellent and the staff were very helpful. I am sharing my honest feedback.,Positive
+212,42,Female,Education,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+213,55,Prefer not to say,Hospitality,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+214,24,Female,IT,"The team was friendly, professional, and supportive.",Positive
+215,41,Male,Healthcare,"Amazing support and quick response. I would recommend it. Overall, I appreciate the experience.",Positive
+216,24,Prefer not to say,Education,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+217,43,Female,Sales,"The facilities were dirty and the experience was frustrating. Overall, I appreciate the experience.",Negative
+218,60,Male,Hospitality,"The experience was normal and nothing unusual happened. Overall, I appreciate the experience.",Neutral
+219,39,Male,Sales,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+220,53,Male,IT,"The product is difficult to use and does not work properly. Overall, I appreciate the experience.",Negative
+221,27,Prefer not to say,Customer Support,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+222,52,Female,Sales,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+223,18,Female,Sales,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+224,34,Male,Sales,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+225,22,Female,Healthcare,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+226,24,Female,IT,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+227,60,Prefer not to say,Education,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+228,48,Female,Healthcare,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+229,46,Male,Customer Support,Bad quality and poor value for money.,Negative
+230,26,Female,IT,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+231,38,Female,IT,I am dissatisfied because the response was very late.,Negative
+232,56,Female,Customer Support,Bad quality and poor value for money. This feedback is about the service I received.,Negative
+233,59,Prefer not to say,Hospitality,I am disappointed with the quality and overall experience.,Negative
+234,32,Female,Education,The quality was neither good nor bad. I experienced this during the last month.,Neutral
+235,24,Female,Healthcare,The quality was neither good nor bad. I experienced this during the last month.,Neutral
+236,27,Prefer not to say,Healthcare,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+237,45,Male,Hospitality,"I am very satisfied with the quality and overall experience. Overall, I appreciate the experience.",Positive
+238,21,Prefer not to say,IT,"The process was slow, confusing, and badly organized. This feedback is about the service I received.",Negative
+239,40,Prefer not to say,Healthcare,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+240,56,Female,Education,The service was average and met my basic expectations. I am sharing my honest feedback.,Neutral
+241,27,Prefer not to say,Healthcare,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+242,53,Female,Customer Support,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+243,45,Prefer not to say,IT,The experience was worse than expected. Very unhappy. This is based on my recent visit.,Negative
+244,56,Prefer not to say,Hospitality,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+245,37,Female,Education,"Great experience, everything was smooth and well organized. I am sharing my honest feedback.",Positive
+246,60,Female,Customer Support,"Great experience, everything was smooth and well organized. This feedback is about the service I received.",Positive
+247,51,Male,Healthcare,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+248,41,Female,Hospitality,The facilities were clean and the experience was wonderful. This is based on my recent visit.,Positive
+249,23,Male,Sales,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+250,23,Female,Healthcare,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+251,46,Female,Education,Bad quality and poor value for money. This feedback is about the service I received.,Negative
+252,40,Female,Customer Support,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+253,51,Prefer not to say,Education,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+254,21,Male,Sales,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+255,34,Female,Education,"The product is useful, reliable, and easy to use. This is based on my recent visit.",Positive
+256,45,Male,Sales,Good quality and excellent value for money.,Positive
+257,53,Prefer not to say,Education,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+258,19,Female,Customer Support,The service was excellent and the staff were very helpful. I experienced this during the last month.,Positive
+259,54,Female,Hospitality,I used the product for a short time and have no further comments. I experienced this during the last month.,Neutral
+260,43,Male,Education,"Terrible support. I would not recommend this service. Overall, I appreciate the experience.",Negative
+261,41,Male,Healthcare,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+262,55,Female,IT,The process was completed within the expected time. I experienced this during the last month.,Neutral
+263,39,Male,Education,Amazing support and quick response. I would recommend it.,Positive
+264,58,Male,IT,I am disappointed with the quality and overall experience. This feedback is about the service I received.,Negative
+265,59,Male,Sales,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+266,29,Prefer not to say,Sales,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+267,58,Female,Healthcare,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+268,54,Prefer not to say,Hospitality,The experience was worse than expected. Very unhappy. I experienced this during the last month.,Negative
+269,38,Male,Healthcare,The staff provided the information I requested.,Neutral
+270,37,Female,IT,Good quality and excellent value for money.,Positive
+271,37,Female,Healthcare,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+272,22,Prefer not to say,Customer Support,The facilities were clean and the experience was wonderful. I am sharing my honest feedback.,Positive
+273,47,Prefer not to say,IT,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+274,54,Prefer not to say,Sales,The service was average and met my basic expectations. I experienced this during the last month.,Neutral
+275,27,Male,Healthcare,Good quality and excellent value for money. This feedback is about the service I received.,Positive
+276,23,Prefer not to say,Hospitality,The facilities were clean and the experience was wonderful.,Positive
+277,46,Female,IT,"The product is useful, reliable, and easy to use.",Positive
+278,41,Female,Healthcare,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+279,56,Male,Hospitality,The facilities were clean and the experience was wonderful.,Positive
+280,24,Prefer not to say,Hospitality,I am disappointed with the quality and overall experience. I am sharing my honest feedback.,Negative
+281,60,Prefer not to say,Sales,Amazing support and quick response. I would recommend it.,Positive
+282,27,Female,Education,The experience exceeded my expectations. Very happy.,Positive
+283,56,Prefer not to say,Customer Support,The quality was neither good nor bad. This is based on my recent visit.,Neutral
+284,39,Male,Hospitality,"The team was friendly, professional, and supportive.",Positive
+285,59,Prefer not to say,Healthcare,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+286,37,Male,Sales,The service was poor and the staff were not helpful. I am sharing my honest feedback.,Negative
+287,32,Male,Sales,Good quality and excellent value for money. This is based on my recent visit.,Positive
+288,52,Prefer not to say,IT,I am very satisfied with the quality and overall experience. This feedback is about the service I received.,Positive
+289,26,Prefer not to say,Healthcare,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+290,57,Male,Hospitality,"Great experience, everything was smooth and well organized.",Positive
+291,33,Female,IT,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+292,52,Male,Education,Good quality and excellent value for money. This is based on my recent visit.,Positive
+293,41,Prefer not to say,IT,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+294,42,Prefer not to say,IT,The experience was normal and nothing unusual happened. I am sharing my honest feedback.,Neutral
+295,56,Male,Education,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+296,53,Male,Hospitality,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+297,23,Male,Education,"The experience was okay, with some good and some average points. I am sharing my honest feedback.",Neutral
+298,45,Male,Sales,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+299,44,Male,Healthcare,"The staff provided the information I requested. Overall, I appreciate the experience.",Neutral
+300,23,Female,Sales,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+301,59,Female,Sales,I am very satisfied with the quality and overall experience.,Positive
+302,26,Prefer not to say,Healthcare,Amazing support and quick response. I would recommend it. I experienced this during the last month.,Positive
+303,19,Female,Sales,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+304,56,Prefer not to say,Healthcare,The service is acceptable but could be improved.,Neutral
+305,37,Male,Customer Support,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+306,22,Male,Healthcare,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+307,50,Prefer not to say,Sales,The service was poor and the staff were not helpful.,Negative
+308,18,Prefer not to say,Education,Terrible support. I would not recommend this service. I experienced this during the last month.,Negative
+309,60,Prefer not to say,Customer Support,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+310,51,Prefer not to say,IT,"The facilities were dirty and the experience was frustrating. Overall, I appreciate the experience.",Negative
+311,19,Female,Healthcare,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+312,34,Prefer not to say,Customer Support,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+313,33,Prefer not to say,Hospitality,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+314,39,Male,Customer Support,The experience was worse than expected. Very unhappy.,Negative
+315,29,Prefer not to say,Healthcare,The facilities were clean and the experience was wonderful.,Positive
+316,29,Male,Customer Support,The experience was normal and nothing unusual happened.,Neutral
+317,36,Male,Customer Support,"Bad quality and poor value for money. Overall, I appreciate the experience.",Negative
+318,37,Prefer not to say,Healthcare,The service was poor and the staff were not helpful. I am sharing my honest feedback.,Negative
+319,34,Male,Hospitality,The service is acceptable but could be improved. I experienced this during the last month.,Neutral
+320,59,Female,Education,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+321,43,Prefer not to say,Healthcare,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+322,29,Female,Hospitality,The quality was neither good nor bad. I am sharing my honest feedback.,Neutral
+323,23,Prefer not to say,Healthcare,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+324,52,Female,Education,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+325,36,Female,Healthcare,The facilities were clean and the experience was wonderful.,Positive
+326,46,Female,Healthcare,The team was rude and did not solve my problem. This is based on my recent visit.,Negative
+327,45,Female,Hospitality,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+328,60,Prefer not to say,Healthcare,"The service was average and met my basic expectations. Overall, I appreciate the experience.",Neutral
+329,27,Prefer not to say,Hospitality,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+330,22,Male,Hospitality,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+331,20,Prefer not to say,Sales,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+332,46,Male,IT,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+333,38,Prefer not to say,Education,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+334,29,Female,IT,"I am very satisfied with the quality and overall experience. Overall, I appreciate the experience.",Positive
+335,34,Female,Hospitality,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+336,49,Male,Customer Support,The experience exceeded my expectations. Very happy. I am sharing my honest feedback.,Positive
+337,29,Prefer not to say,Healthcare,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+338,40,Prefer not to say,Customer Support,The staff provided the information I requested.,Neutral
+339,28,Prefer not to say,Hospitality,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+340,50,Male,Customer Support,The product has standard features and performs as described. I am sharing my honest feedback.,Neutral
+341,49,Male,Education,The product has standard features and performs as described. This is based on my recent visit.,Neutral
+342,53,Male,IT,The facilities were dirty and the experience was frustrating. I experienced this during the last month.,Negative
+343,43,Prefer not to say,Hospitality,"The experience was okay, with some good and some average points. I am sharing my honest feedback.",Neutral
+344,54,Male,Sales,The team was rude and did not solve my problem. I experienced this during the last month.,Negative
+345,47,Prefer not to say,IT,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+346,55,Male,Sales,I love the service because it is fast and convenient.,Positive
+347,51,Male,Education,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+348,32,Female,IT,The facilities were clean and the experience was wonderful.,Positive
+349,30,Prefer not to say,IT,"The experience was okay, with some good and some average points. I am sharing my honest feedback.",Neutral
+350,52,Male,IT,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+351,27,Male,Hospitality,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+352,54,Male,Customer Support,The experience was worse than expected. Very unhappy. I am sharing my honest feedback.,Negative
+353,59,Male,IT,The experience exceeded my expectations. Very happy. I am sharing my honest feedback.,Positive
+354,58,Prefer not to say,Education,The service was excellent and the staff were very helpful. I experienced this during the last month.,Positive
+355,33,Prefer not to say,Healthcare,Terrible support. I would not recommend this service. I experienced this during the last month.,Negative
+356,21,Male,Healthcare,I am very satisfied with the quality and overall experience.,Positive
+357,39,Prefer not to say,Sales,Good quality and excellent value for money. This is based on my recent visit.,Positive
+358,40,Female,Sales,The facilities were clean and the experience was wonderful.,Positive
+359,24,Female,Sales,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+360,33,Male,Customer Support,Terrible support. I would not recommend this service. I experienced this during the last month.,Negative
+361,44,Male,Sales,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+362,38,Male,Sales,I used the product for a short time and have no further comments.,Neutral
+363,49,Female,Healthcare,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+364,47,Male,Sales,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+365,36,Female,IT,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+366,52,Male,Customer Support,The experience was normal and nothing unusual happened. I am sharing my honest feedback.,Neutral
+367,41,Female,Education,Amazing support and quick response. I would recommend it.,Positive
+368,53,Male,Education,The service was excellent and the staff were very helpful. This feedback is about the service I received.,Positive
+369,50,Female,IT,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+370,57,Male,Sales,The experience exceeded my expectations. Very happy.,Positive
+371,39,Prefer not to say,Education,The quality was neither good nor bad. I am sharing my honest feedback.,Neutral
+372,50,Female,IT,The product is difficult to use and does not work properly. This feedback is about the service I received.,Negative
+373,39,Female,IT,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+374,26,Female,IT,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+375,37,Prefer not to say,Education,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+376,49,Prefer not to say,IT,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+377,39,Prefer not to say,Customer Support,The service was excellent and the staff were very helpful. I am sharing my honest feedback.,Positive
+378,58,Male,IT,I used the product for a short time and have no further comments. I am sharing my honest feedback.,Neutral
+379,32,Prefer not to say,Customer Support,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+380,58,Prefer not to say,IT,"The process was slow, confusing, and badly organized. This feedback is about the service I received.",Negative
+381,33,Male,IT,The team was rude and did not solve my problem. This is based on my recent visit.,Negative
+382,19,Female,Education,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+383,31,Female,IT,"The team was friendly, professional, and supportive.",Positive
+384,21,Prefer not to say,Sales,Bad quality and poor value for money.,Negative
+385,60,Female,IT,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+386,52,Female,IT,"Great experience, everything was smooth and well organized. I experienced this during the last month.",Positive
+387,48,Male,Sales,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+388,37,Female,Hospitality,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+389,48,Female,IT,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+390,25,Prefer not to say,Hospitality,I have no strong opinion about the service. I am sharing my honest feedback.,Neutral
+391,27,Female,Customer Support,The team was rude and did not solve my problem. I am sharing my honest feedback.,Negative
+392,46,Prefer not to say,Education,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+393,52,Female,IT,The product is difficult to use and does not work properly. This is based on my recent visit.,Negative
+394,57,Prefer not to say,IT,"The process was slow, confusing, and badly organized. Overall, I appreciate the experience.",Negative
+395,51,Male,Hospitality,The service was excellent and the staff were very helpful.,Positive
+396,39,Prefer not to say,Healthcare,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+397,53,Male,Healthcare,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+398,59,Male,Education,Bad quality and poor value for money. I experienced this during the last month.,Negative
+399,59,Prefer not to say,Sales,"The service was excellent and the staff were very helpful. Overall, I appreciate the experience.",Positive
+400,44,Male,Customer Support,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+401,29,Prefer not to say,Education,The quality was neither good nor bad. I experienced this during the last month.,Neutral
+402,54,Prefer not to say,Customer Support,The service was average and met my basic expectations. I am sharing my honest feedback.,Neutral
+403,47,Prefer not to say,IT,The staff provided the information I requested. I am sharing my honest feedback.,Neutral
+404,47,Female,Sales,"The process was slow, confusing, and badly organized. This feedback is about the service I received.",Negative
+405,47,Prefer not to say,Education,The staff provided the information I requested. This is based on my recent visit.,Neutral
+406,39,Female,IT,The service was poor and the staff were not helpful.,Negative
+407,57,Prefer not to say,Healthcare,The product is difficult to use and does not work properly. This is based on my recent visit.,Negative
+408,23,Female,Hospitality,The service is acceptable but could be improved. I am sharing my honest feedback.,Neutral
+409,38,Male,Customer Support,"Great experience, everything was smooth and well organized. I experienced this during the last month.",Positive
+410,35,Female,Education,"The product is useful, reliable, and easy to use. I experienced this during the last month.",Positive
+411,34,Prefer not to say,Education,"The experience was worse than expected. Very unhappy. Overall, I appreciate the experience.",Negative
+412,25,Female,Education,The service was poor and the staff were not helpful.,Negative
+413,37,Prefer not to say,Customer Support,I love the service because it is fast and convenient.,Positive
+414,57,Male,Sales,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+415,47,Prefer not to say,IT,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+416,52,Prefer not to say,Sales,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+417,51,Female,IT,"The experience was worse than expected. Very unhappy. Overall, I appreciate the experience.",Negative
+418,25,Male,IT,I am disappointed with the quality and overall experience. This feedback is about the service I received.,Negative
+419,52,Male,Sales,The process was completed within the expected time. This feedback is about the service I received.,Neutral
+420,25,Prefer not to say,Sales,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+421,50,Female,Customer Support,"Bad quality and poor value for money. Overall, I appreciate the experience.",Negative
+422,47,Prefer not to say,Customer Support,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+423,19,Female,Education,Terrible support. I would not recommend this service.,Negative
+424,22,Male,Healthcare,The process was completed within the expected time. This feedback is about the service I received.,Neutral
+425,21,Male,Healthcare,I am very satisfied with the quality and overall experience. This feedback is about the service I received.,Positive
+426,26,Prefer not to say,Hospitality,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+427,42,Female,Healthcare,The team was rude and did not solve my problem. I am sharing my honest feedback.,Negative
+428,59,Female,Customer Support,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+429,51,Male,Hospitality,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+430,37,Female,Hospitality,"The service was average and met my basic expectations. Overall, I appreciate the experience.",Neutral
+431,42,Male,Sales,The team was rude and did not solve my problem. This feedback is about the service I received.,Negative
+432,30,Prefer not to say,Customer Support,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+433,19,Male,Sales,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+434,46,Prefer not to say,Hospitality,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+435,20,Female,Healthcare,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+436,26,Prefer not to say,Education,"The product is useful, reliable, and easy to use. Overall, I appreciate the experience.",Positive
+437,54,Prefer not to say,Hospitality,The experience exceeded my expectations. Very happy. I am sharing my honest feedback.,Positive
+438,27,Prefer not to say,IT,The process was completed within the expected time. I am sharing my honest feedback.,Neutral
+439,21,Prefer not to say,IT,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+440,45,Prefer not to say,Healthcare,The product has standard features and performs as described.,Neutral
+441,60,Female,IT,The facilities were clean and the experience was wonderful.,Positive
+442,27,Female,Healthcare,"The team was friendly, professional, and supportive. I experienced this during the last month.",Positive
+443,33,Male,Education,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+444,21,Prefer not to say,Healthcare,The product has standard features and performs as described. I experienced this during the last month.,Neutral
+445,26,Female,Sales,The service is acceptable but could be improved. This feedback is about the service I received.,Neutral
+446,23,Female,Education,The facilities were clean and the experience was wonderful.,Positive
+447,35,Female,Hospitality,"The product is useful, reliable, and easy to use. Overall, I appreciate the experience.",Positive
+448,30,Prefer not to say,Hospitality,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+449,31,Female,Education,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+450,30,Prefer not to say,Customer Support,The service was average and met my basic expectations. This is based on my recent visit.,Neutral
+451,56,Prefer not to say,Sales,Bad quality and poor value for money. This is based on my recent visit.,Negative
+452,38,Female,Healthcare,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+453,34,Female,IT,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+454,48,Female,Sales,"The experience was normal and nothing unusual happened. Overall, I appreciate the experience.",Neutral
+455,54,Male,Hospitality,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+456,55,Prefer not to say,Hospitality,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+457,39,Male,Healthcare,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+458,53,Prefer not to say,Hospitality,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+459,59,Prefer not to say,Healthcare,Good quality and excellent value for money.,Positive
+460,26,Prefer not to say,IT,The facilities were dirty and the experience was frustrating. This is based on my recent visit.,Negative
+461,21,Prefer not to say,Customer Support,I am dissatisfied because the response was very late.,Negative
+462,21,Male,Healthcare,"The experience was okay, with some good and some average points.",Neutral
+463,27,Male,Sales,"The product is useful, reliable, and easy to use. Overall, I appreciate the experience.",Positive
+464,57,Prefer not to say,Hospitality,"The facilities were dirty and the experience was frustrating. Overall, I appreciate the experience.",Negative
+465,49,Male,Customer Support,The experience was normal and nothing unusual happened.,Neutral
+466,19,Prefer not to say,Hospitality,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+467,50,Prefer not to say,Hospitality,"Amazing support and quick response. I would recommend it. Overall, I appreciate the experience.",Positive
+468,24,Prefer not to say,Sales,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+469,34,Female,Education,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+470,43,Female,IT,I am disappointed with the quality and overall experience. I am sharing my honest feedback.,Negative
+471,23,Prefer not to say,Hospitality,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+472,42,Female,IT,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+473,28,Male,Healthcare,The service was poor and the staff were not helpful.,Negative
+474,24,Prefer not to say,Customer Support,The staff provided the information I requested. This feedback is about the service I received.,Neutral
+475,35,Male,Customer Support,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+476,54,Prefer not to say,Customer Support,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+477,31,Prefer not to say,Sales,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+478,37,Male,IT,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+479,52,Female,Healthcare,"The team was friendly, professional, and supportive.",Positive
+480,23,Prefer not to say,Hospitality,"The process was slow, confusing, and badly organized.",Negative
+481,45,Male,Customer Support,"The service was average and met my basic expectations. Overall, I appreciate the experience.",Neutral
+482,43,Female,Customer Support,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+483,32,Female,IT,Bad quality and poor value for money. I experienced this during the last month.,Negative
+484,55,Prefer not to say,Healthcare,The quality was neither good nor bad. This is based on my recent visit.,Neutral
+485,33,Prefer not to say,Customer Support,The experience exceeded my expectations. Very happy. I am sharing my honest feedback.,Positive
+486,58,Male,Hospitality,"Great experience, everything was smooth and well organized. I experienced this during the last month.",Positive
+487,23,Male,Education,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+488,26,Male,Sales,"Amazing support and quick response. I would recommend it. Overall, I appreciate the experience.",Positive
+489,50,Female,Customer Support,I love the service because it is fast and convenient. This feedback is about the service I received.,Positive
+490,23,Prefer not to say,IT,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+491,36,Female,Healthcare,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+492,54,Prefer not to say,Sales,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+493,35,Female,Education,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+494,45,Female,Healthcare,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+495,34,Male,Hospitality,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+496,30,Female,Customer Support,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+497,39,Prefer not to say,Healthcare,The service was excellent and the staff were very helpful. I experienced this during the last month.,Positive
+498,39,Female,Hospitality,The staff provided the information I requested. I experienced this during the last month.,Neutral
+499,38,Prefer not to say,Hospitality,The product has standard features and performs as described. I am sharing my honest feedback.,Neutral
+500,43,Female,Education,The facilities were clean and the experience was wonderful. This is based on my recent visit.,Positive
+501,33,Female,Healthcare,Bad quality and poor value for money. This feedback is about the service I received.,Negative
+502,25,Prefer not to say,Sales,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+503,53,Male,Hospitality,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+504,36,Prefer not to say,Customer Support,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+505,49,Male,Hospitality,The quality was neither good nor bad.,Neutral
+506,27,Prefer not to say,Healthcare,Amazing support and quick response. I would recommend it.,Positive
+507,56,Female,IT,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+508,44,Prefer not to say,Customer Support,I love the service because it is fast and convenient.,Positive
+509,52,Prefer not to say,Hospitality,The facilities were dirty and the experience was frustrating.,Negative
+510,60,Prefer not to say,Education,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+511,54,Prefer not to say,Hospitality,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+512,24,Male,Customer Support,The facilities were dirty and the experience was frustrating. I experienced this during the last month.,Negative
+513,51,Prefer not to say,IT,I love the service because it is fast and convenient.,Positive
+514,41,Female,Healthcare,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+515,50,Male,Education,The experience was worse than expected. Very unhappy.,Negative
+516,36,Female,Customer Support,"The experience was normal and nothing unusual happened. Overall, I appreciate the experience.",Neutral
+517,37,Female,Healthcare,"Great experience, everything was smooth and well organized. I am sharing my honest feedback.",Positive
+518,40,Female,Customer Support,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+519,22,Female,Customer Support,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+520,39,Prefer not to say,Customer Support,"The experience was okay, with some good and some average points. Overall, I appreciate the experience.",Neutral
+521,33,Prefer not to say,Sales,"The process was slow, confusing, and badly organized.",Negative
+522,45,Female,Sales,The facilities were dirty and the experience was frustrating. This feedback is about the service I received.,Negative
+523,58,Prefer not to say,Healthcare,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+524,46,Prefer not to say,Healthcare,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+525,35,Prefer not to say,Customer Support,"The product is useful, reliable, and easy to use. This is based on my recent visit.",Positive
+526,41,Female,Sales,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+527,49,Prefer not to say,Hospitality,Terrible support. I would not recommend this service.,Negative
+528,43,Prefer not to say,Customer Support,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+529,29,Prefer not to say,Hospitality,Good quality and excellent value for money. This feedback is about the service I received.,Positive
+530,23,Prefer not to say,Sales,I used the product for a short time and have no further comments. This feedback is about the service I received.,Neutral
+531,25,Male,Education,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+532,44,Prefer not to say,Sales,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+533,49,Prefer not to say,IT,The team was rude and did not solve my problem. This is based on my recent visit.,Negative
+534,28,Female,Education,"The process was slow, confusing, and badly organized. This feedback is about the service I received.",Negative
+535,57,Male,Education,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+536,30,Female,IT,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+537,49,Female,Hospitality,Bad quality and poor value for money. I experienced this during the last month.,Negative
+538,23,Prefer not to say,Customer Support,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+539,20,Female,Sales,The product is difficult to use and does not work properly. I am sharing my honest feedback.,Negative
+540,54,Prefer not to say,Healthcare,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+541,25,Female,IT,I am disappointed with the quality and overall experience. This feedback is about the service I received.,Negative
+542,20,Prefer not to say,Healthcare,The staff provided the information I requested. This feedback is about the service I received.,Neutral
+543,59,Male,Education,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+544,34,Female,Customer Support,The service was average and met my basic expectations. I experienced this during the last month.,Neutral
+545,31,Prefer not to say,IT,I am very satisfied with the quality and overall experience. This is based on my recent visit.,Positive
+546,45,Male,IT,The experience was worse than expected. Very unhappy.,Negative
+547,21,Prefer not to say,Education,"The product is useful, reliable, and easy to use. This is based on my recent visit.",Positive
+548,28,Female,Hospitality,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+549,50,Prefer not to say,Customer Support,The experience exceeded my expectations. Very happy. I am sharing my honest feedback.,Positive
+550,35,Prefer not to say,Sales,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+551,27,Prefer not to say,Education,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+552,27,Prefer not to say,Hospitality,The quality was neither good nor bad. I experienced this during the last month.,Neutral
+553,46,Male,Hospitality,"The team was friendly, professional, and supportive. I experienced this during the last month.",Positive
+554,50,Prefer not to say,Education,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+555,49,Female,IT,The facilities were dirty and the experience was frustrating. I experienced this during the last month.,Negative
+556,47,Prefer not to say,Hospitality,I am very satisfied with the quality and overall experience.,Positive
+557,43,Male,Healthcare,I am disappointed with the quality and overall experience. This feedback is about the service I received.,Negative
+558,38,Female,Education,The experience was normal and nothing unusual happened. I am sharing my honest feedback.,Neutral
+559,49,Female,Hospitality,"The process was slow, confusing, and badly organized. This feedback is about the service I received.",Negative
+560,58,Female,Customer Support,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+561,47,Male,Healthcare,"Great experience, everything was smooth and well organized. I experienced this during the last month.",Positive
+562,37,Male,Education,"Great experience, everything was smooth and well organized.",Positive
+563,23,Female,Hospitality,The facilities were clean and the experience was wonderful. I am sharing my honest feedback.,Positive
+564,43,Prefer not to say,Education,"The product has standard features and performs as described. Overall, I appreciate the experience.",Neutral
+565,59,Male,Hospitality,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+566,22,Male,IT,"The product is useful, reliable, and easy to use. I experienced this during the last month.",Positive
+567,18,Prefer not to say,Education,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+568,26,Female,Customer Support,The quality was neither good nor bad.,Neutral
+569,24,Male,Education,I am very satisfied with the quality and overall experience.,Positive
+570,42,Male,Hospitality,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+571,51,Prefer not to say,Customer Support,"The product has standard features and performs as described. Overall, I appreciate the experience.",Neutral
+572,40,Prefer not to say,Sales,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+573,57,Prefer not to say,Healthcare,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+574,26,Male,IT,"The experience was okay, with some good and some average points. Overall, I appreciate the experience.",Neutral
+575,38,Male,Sales,The facilities were dirty and the experience was frustrating. I experienced this during the last month.,Negative
+576,53,Prefer not to say,IT,I am very satisfied with the quality and overall experience. This is based on my recent visit.,Positive
+577,19,Prefer not to say,Education,Terrible support. I would not recommend this service.,Negative
+578,30,Prefer not to say,Healthcare,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+579,49,Female,Customer Support,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+580,51,Male,Education,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+581,54,Female,Education,The product has standard features and performs as described. I experienced this during the last month.,Neutral
+582,22,Male,IT,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+583,20,Male,Healthcare,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+584,45,Prefer not to say,Healthcare,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+585,57,Male,Education,I love the service because it is fast and convenient. This feedback is about the service I received.,Positive
+586,31,Male,IT,I am very satisfied with the quality and overall experience. This feedback is about the service I received.,Positive
+587,59,Prefer not to say,Hospitality,The experience exceeded my expectations. Very happy.,Positive
+588,33,Male,Sales,"The team was friendly, professional, and supportive.",Positive
+589,47,Prefer not to say,IT,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+590,18,Prefer not to say,Sales,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+591,40,Prefer not to say,IT,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+592,41,Male,Hospitality,Terrible support. I would not recommend this service. This is based on my recent visit.,Negative
+593,25,Male,Education,Terrible support. I would not recommend this service.,Negative
+594,22,Female,Hospitality,I have no strong opinion about the service. This feedback is about the service I received.,Neutral
+595,47,Prefer not to say,Education,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+596,41,Male,Education,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+597,25,Male,Hospitality,The experience was worse than expected. Very unhappy.,Negative
+598,33,Male,Healthcare,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+599,20,Prefer not to say,Hospitality,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+600,38,Male,Healthcare,The team was rude and did not solve my problem. This is based on my recent visit.,Negative
+601,22,Prefer not to say,Education,The staff provided the information I requested. I am sharing my honest feedback.,Neutral
+602,32,Prefer not to say,Customer Support,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+603,36,Female,Education,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+604,41,Male,Education,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+605,57,Male,Healthcare,Terrible support. I would not recommend this service.,Negative
+606,52,Male,Sales,Good quality and excellent value for money. This is based on my recent visit.,Positive
+607,32,Prefer not to say,Education,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+608,18,Prefer not to say,Healthcare,The service was poor and the staff were not helpful. I am sharing my honest feedback.,Negative
+609,31,Prefer not to say,Sales,"I have no strong opinion about the service. Overall, I appreciate the experience.",Neutral
+610,35,Male,Customer Support,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+611,41,Female,Hospitality,The service is acceptable but could be improved. I experienced this during the last month.,Neutral
+612,26,Prefer not to say,Healthcare,I am very satisfied with the quality and overall experience. This feedback is about the service I received.,Positive
+613,45,Prefer not to say,Sales,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+614,43,Prefer not to say,Hospitality,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+615,32,Male,Sales,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+616,27,Male,Sales,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+617,25,Prefer not to say,Education,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+618,37,Female,Education,The process was completed within the expected time. I experienced this during the last month.,Neutral
+619,37,Prefer not to say,Hospitality,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+620,27,Male,Hospitality,The product is difficult to use and does not work properly. I am sharing my honest feedback.,Negative
+621,50,Male,Hospitality,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+622,43,Female,IT,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+623,47,Male,Sales,"The product is difficult to use and does not work properly. Overall, I appreciate the experience.",Negative
+624,26,Male,Healthcare,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+625,55,Female,Customer Support,I am very satisfied with the quality and overall experience. This feedback is about the service I received.,Positive
+626,59,Female,Sales,I am very satisfied with the quality and overall experience. This is based on my recent visit.,Positive
+627,20,Female,Customer Support,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+628,43,Female,Customer Support,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+629,40,Male,Sales,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+630,20,Prefer not to say,IT,Good quality and excellent value for money. This is based on my recent visit.,Positive
+631,44,Prefer not to say,Healthcare,Terrible support. I would not recommend this service. I experienced this during the last month.,Negative
+632,26,Female,Sales,Amazing support and quick response. I would recommend it. I experienced this during the last month.,Positive
+633,58,Prefer not to say,Customer Support,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+634,52,Female,Education,The staff provided the information I requested. I experienced this during the last month.,Neutral
+635,42,Female,Sales,The service is acceptable but could be improved. I am sharing my honest feedback.,Neutral
+636,19,Female,Customer Support,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+637,40,Prefer not to say,Sales,The experience was normal and nothing unusual happened. This feedback is about the service I received.,Neutral
+638,60,Male,Education,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+639,54,Female,Education,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+640,33,Prefer not to say,Education,The product has standard features and performs as described. This is based on my recent visit.,Neutral
+641,19,Prefer not to say,Hospitality,The staff provided the information I requested. This feedback is about the service I received.,Neutral
+642,27,Prefer not to say,Sales,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+643,37,Male,Healthcare,The experience was normal and nothing unusual happened. This feedback is about the service I received.,Neutral
+644,56,Male,Customer Support,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+645,57,Male,Sales,The service was poor and the staff were not helpful. I am sharing my honest feedback.,Negative
+646,21,Male,Sales,"Great experience, everything was smooth and well organized. I am sharing my honest feedback.",Positive
+647,51,Female,Customer Support,"The process was slow, confusing, and badly organized. Overall, I appreciate the experience.",Negative
+648,24,Female,Education,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+649,45,Prefer not to say,Healthcare,"Great experience, everything was smooth and well organized.",Positive
+650,53,Prefer not to say,IT,"The process was slow, confusing, and badly organized.",Negative
+651,55,Male,Healthcare,The product is difficult to use and does not work properly.,Negative
+652,29,Prefer not to say,Customer Support,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+653,54,Male,Sales,I used the product for a short time and have no further comments. I experienced this during the last month.,Neutral
+654,58,Prefer not to say,Customer Support,The experience was worse than expected. Very unhappy. This is based on my recent visit.,Negative
+655,22,Male,Education,The product has standard features and performs as described. I am sharing my honest feedback.,Neutral
+656,23,Prefer not to say,Hospitality,The product has standard features and performs as described.,Neutral
+657,18,Female,Sales,The facilities were dirty and the experience was frustrating. I experienced this during the last month.,Negative
+658,34,Male,Hospitality,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+659,44,Male,Healthcare,"The team was friendly, professional, and supportive. I experienced this during the last month.",Positive
+660,52,Female,Customer Support,The team was rude and did not solve my problem. I am sharing my honest feedback.,Negative
+661,32,Male,Healthcare,I used the product for a short time and have no further comments.,Neutral
+662,19,Female,Education,The service was excellent and the staff were very helpful. I am sharing my honest feedback.,Positive
+663,28,Female,Sales,"The experience was okay, with some good and some average points. I am sharing my honest feedback.",Neutral
+664,39,Prefer not to say,IT,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+665,59,Male,IT,The service was average and met my basic expectations. I experienced this during the last month.,Neutral
+666,24,Female,Sales,"The product has standard features and performs as described. Overall, I appreciate the experience.",Neutral
+667,53,Prefer not to say,Hospitality,The quality was neither good nor bad.,Neutral
+668,33,Male,Customer Support,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+669,27,Male,Education,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+670,60,Prefer not to say,IT,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+671,31,Male,Hospitality,"I am disappointed with the quality and overall experience. Overall, I appreciate the experience.",Negative
+672,25,Female,Healthcare,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+673,59,Prefer not to say,Healthcare,"Terrible support. I would not recommend this service. Overall, I appreciate the experience.",Negative
+674,29,Female,Customer Support,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+675,32,Female,IT,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+676,60,Female,IT,"I am very satisfied with the quality and overall experience. Overall, I appreciate the experience.",Positive
+677,53,Male,Healthcare,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+678,48,Prefer not to say,Sales,The quality was neither good nor bad. This feedback is about the service I received.,Neutral
+679,20,Prefer not to say,IT,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+680,57,Male,Customer Support,I used the product for a short time and have no further comments.,Neutral
+681,28,Male,Sales,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+682,45,Male,Hospitality,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+683,38,Prefer not to say,Customer Support,The experience exceeded my expectations. Very happy. I am sharing my honest feedback.,Positive
+684,53,Female,Education,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+685,57,Prefer not to say,IT,The service was poor and the staff were not helpful.,Negative
+686,27,Male,IT,I am disappointed with the quality and overall experience. I experienced this during the last month.,Negative
+687,54,Male,Education,"I am disappointed with the quality and overall experience. Overall, I appreciate the experience.",Negative
+688,34,Female,Hospitality,The staff provided the information I requested. I experienced this during the last month.,Neutral
+689,20,Male,Education,The experience was worse than expected. Very unhappy. I experienced this during the last month.,Negative
+690,43,Male,Healthcare,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+691,33,Male,Hospitality,The staff provided the information I requested.,Neutral
+692,19,Female,Education,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+693,24,Male,Sales,Good quality and excellent value for money.,Positive
+694,35,Prefer not to say,Healthcare,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+695,46,Male,Healthcare,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+696,21,Prefer not to say,Sales,I am dissatisfied because the response was very late. I am sharing my honest feedback.,Negative
+697,26,Prefer not to say,IT,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+698,21,Male,Customer Support,"The product is useful, reliable, and easy to use. This is based on my recent visit.",Positive
+699,30,Female,Education,The facilities were dirty and the experience was frustrating.,Negative
+700,58,Male,Hospitality,The service is acceptable but could be improved. I experienced this during the last month.,Neutral
+701,56,Female,Sales,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+702,53,Female,Education,The experience was normal and nothing unusual happened. This feedback is about the service I received.,Neutral
+703,23,Female,Customer Support,Amazing support and quick response. I would recommend it.,Positive
+704,31,Male,Hospitality,"Great experience, everything was smooth and well organized. This feedback is about the service I received.",Positive
+705,59,Female,IT,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+706,26,Prefer not to say,Sales,The service was excellent and the staff were very helpful. I experienced this during the last month.,Positive
+707,34,Prefer not to say,Education,The service was poor and the staff were not helpful. This is based on my recent visit.,Negative
+708,42,Female,Healthcare,Terrible support. I would not recommend this service. I experienced this during the last month.,Negative
+709,51,Prefer not to say,Healthcare,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+710,60,Female,IT,The service was poor and the staff were not helpful. This feedback is about the service I received.,Negative
+711,37,Prefer not to say,Customer Support,The experience was worse than expected. Very unhappy. I am sharing my honest feedback.,Negative
+712,58,Female,Education,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+713,27,Prefer not to say,Sales,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+714,60,Female,Hospitality,I used the product for a short time and have no further comments. I experienced this during the last month.,Neutral
+715,49,Female,Education,The service was excellent and the staff were very helpful.,Positive
+716,20,Prefer not to say,Hospitality,The quality was neither good nor bad. I experienced this during the last month.,Neutral
+717,32,Prefer not to say,IT,The process was completed within the expected time. I am sharing my honest feedback.,Neutral
+718,40,Prefer not to say,Education,Bad quality and poor value for money.,Negative
+719,36,Male,Healthcare,The service is acceptable but could be improved. This is based on my recent visit.,Neutral
+720,53,Male,Hospitality,Amazing support and quick response. I would recommend it.,Positive
+721,40,Male,Hospitality,"The experience was okay, with some good and some average points. This is based on my recent visit.",Neutral
+722,41,Female,IT,The quality was neither good nor bad. I am sharing my honest feedback.,Neutral
+723,21,Prefer not to say,IT,I am very satisfied with the quality and overall experience. I experienced this during the last month.,Positive
+724,48,Male,IT,"The experience was worse than expected. Very unhappy. Overall, I appreciate the experience.",Negative
+725,37,Female,Customer Support,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+726,30,Female,Healthcare,The product has standard features and performs as described. This is based on my recent visit.,Neutral
+727,38,Prefer not to say,Sales,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+728,58,Male,Education,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+729,35,Male,Sales,The service was poor and the staff were not helpful. I experienced this during the last month.,Negative
+730,23,Male,IT,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+731,45,Female,Healthcare,"The team was friendly, professional, and supportive. I experienced this during the last month.",Positive
+732,41,Male,Education,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+733,19,Prefer not to say,Customer Support,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+734,40,Female,Sales,The product is difficult to use and does not work properly. This is based on my recent visit.,Negative
+735,37,Male,Customer Support,I love the service because it is fast and convenient. This feedback is about the service I received.,Positive
+736,47,Prefer not to say,IT,I have no strong opinion about the service. I am sharing my honest feedback.,Neutral
+737,26,Female,Healthcare,The facilities were dirty and the experience was frustrating. I experienced this during the last month.,Negative
+738,43,Male,Sales,"The product is useful, reliable, and easy to use. This is based on my recent visit.",Positive
+739,19,Prefer not to say,IT,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+740,59,Male,Healthcare,The facilities were clean and the experience was wonderful.,Positive
+741,57,Male,IT,I have no strong opinion about the service. This feedback is about the service I received.,Neutral
+742,19,Male,Hospitality,"The experience was okay, with some good and some average points.",Neutral
+743,25,Prefer not to say,Education,Good quality and excellent value for money. I experienced this during the last month.,Positive
+744,58,Male,Education,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+745,51,Female,IT,I am very satisfied with the quality and overall experience.,Positive
+746,24,Prefer not to say,Hospitality,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+747,24,Female,Sales,"Terrible support. I would not recommend this service. Overall, I appreciate the experience.",Negative
+748,30,Female,Hospitality,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+749,53,Female,Sales,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+750,33,Male,Customer Support,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+751,60,Female,Sales,I am disappointed with the quality and overall experience. This feedback is about the service I received.,Negative
+752,24,Female,Hospitality,"The service is acceptable but could be improved. Overall, I appreciate the experience.",Neutral
+753,47,Male,Customer Support,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+754,41,Prefer not to say,Education,The service was average and met my basic expectations. I am sharing my honest feedback.,Neutral
+755,20,Male,Sales,"I am very satisfied with the quality and overall experience. Overall, I appreciate the experience.",Positive
+756,40,Female,IT,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+757,39,Male,Customer Support,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+758,42,Prefer not to say,Healthcare,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+759,26,Prefer not to say,Hospitality,"The process was slow, confusing, and badly organized. Overall, I appreciate the experience.",Negative
+760,44,Prefer not to say,Healthcare,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+761,57,Female,Education,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+762,49,Male,Healthcare,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+763,59,Female,Customer Support,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+764,54,Prefer not to say,IT,I am dissatisfied because the response was very late.,Negative
+765,51,Prefer not to say,Hospitality,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+766,33,Female,Education,The team was rude and did not solve my problem.,Negative
+767,53,Prefer not to say,Customer Support,The team was rude and did not solve my problem. This is based on my recent visit.,Negative
+768,48,Female,Sales,"Great experience, everything was smooth and well organized. This feedback is about the service I received.",Positive
+769,33,Female,Education,Good quality and excellent value for money. I am sharing my honest feedback.,Positive
+770,59,Female,Healthcare,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+771,46,Prefer not to say,Healthcare,"The experience was okay, with some good and some average points. I experienced this during the last month.",Neutral
+772,38,Male,Healthcare,Good quality and excellent value for money. I experienced this during the last month.,Positive
+773,43,Female,Customer Support,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+774,56,Prefer not to say,Hospitality,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+775,31,Prefer not to say,Hospitality,I love the service because it is fast and convenient. This feedback is about the service I received.,Positive
+776,21,Male,Healthcare,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+777,48,Prefer not to say,Hospitality,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+778,24,Prefer not to say,Sales,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+779,36,Prefer not to say,IT,The facilities were clean and the experience was wonderful.,Positive
+780,28,Female,Sales,"I am very satisfied with the quality and overall experience. Overall, I appreciate the experience.",Positive
+781,34,Prefer not to say,Sales,"The quality was neither good nor bad. Overall, I appreciate the experience.",Neutral
+782,47,Male,Hospitality,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+783,58,Prefer not to say,IT,"The team was friendly, professional, and supportive. Overall, I appreciate the experience.",Positive
+784,60,Prefer not to say,IT,Good quality and excellent value for money. I experienced this during the last month.,Positive
+785,51,Prefer not to say,Customer Support,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+786,48,Prefer not to say,Sales,The team was rude and did not solve my problem. This feedback is about the service I received.,Negative
+787,26,Male,Healthcare,"The process was slow, confusing, and badly organized.",Negative
+788,50,Female,Healthcare,The experience was worse than expected. Very unhappy. I am sharing my honest feedback.,Negative
+789,43,Female,Education,The process was completed within the expected time. I am sharing my honest feedback.,Neutral
+790,44,Prefer not to say,Hospitality,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+791,53,Female,Hospitality,The service is acceptable but could be improved. I am sharing my honest feedback.,Neutral
+792,31,Male,Sales,I am dissatisfied because the response was very late.,Negative
+793,40,Prefer not to say,Sales,Terrible support. I would not recommend this service.,Negative
+794,52,Prefer not to say,Hospitality,The product has standard features and performs as described. This feedback is about the service I received.,Neutral
+795,53,Female,IT,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+796,52,Female,Healthcare,The team was rude and did not solve my problem.,Negative
+797,19,Female,Sales,"The service is acceptable but could be improved. Overall, I appreciate the experience.",Neutral
+798,35,Male,Education,The service was excellent and the staff were very helpful. This is based on my recent visit.,Positive
+799,36,Male,IT,"The process was slow, confusing, and badly organized. Overall, I appreciate the experience.",Negative
+800,57,Prefer not to say,Hospitality,"Good quality and excellent value for money. Overall, I appreciate the experience.",Positive
+801,59,Prefer not to say,Healthcare,The product is difficult to use and does not work properly.,Negative
+802,60,Male,Healthcare,Amazing support and quick response. I would recommend it.,Positive
+803,21,Male,Hospitality,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+804,32,Prefer not to say,Hospitality,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+805,52,Prefer not to say,IT,The facilities were dirty and the experience was frustrating. This feedback is about the service I received.,Negative
+806,46,Male,Hospitality,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+807,50,Male,Healthcare,"Great experience, everything was smooth and well organized.",Positive
+808,34,Male,Sales,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+809,39,Female,Hospitality,"Terrible support. I would not recommend this service. Overall, I appreciate the experience.",Negative
+810,38,Prefer not to say,Customer Support,The service was average and met my basic expectations. This is based on my recent visit.,Neutral
+811,37,Female,IT,The experience was worse than expected. Very unhappy.,Negative
+812,38,Prefer not to say,Sales,I am disappointed with the quality and overall experience.,Negative
+813,50,Male,Healthcare,"The service is acceptable but could be improved. Overall, I appreciate the experience.",Neutral
+814,40,Male,Sales,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+815,36,Male,IT,The facilities were dirty and the experience was frustrating. I am sharing my honest feedback.,Negative
+816,18,Male,Hospitality,I am dissatisfied because the response was very late.,Negative
+817,57,Prefer not to say,Sales,"The product is useful, reliable, and easy to use.",Positive
+818,25,Female,Education,The staff provided the information I requested. I experienced this during the last month.,Neutral
+819,51,Female,IT,"Terrible support. I would not recommend this service. Overall, I appreciate the experience.",Negative
+820,20,Female,Hospitality,The experience was normal and nothing unusual happened. I experienced this during the last month.,Neutral
+821,24,Male,IT,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+822,60,Prefer not to say,Sales,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+823,31,Prefer not to say,Hospitality,"The quality was neither good nor bad. Overall, I appreciate the experience.",Neutral
+824,22,Prefer not to say,Hospitality,The quality was neither good nor bad.,Neutral
+825,39,Male,Customer Support,Good quality and excellent value for money.,Positive
+826,53,Male,IT,"Great experience, everything was smooth and well organized. I am sharing my honest feedback.",Positive
+827,42,Female,Hospitality,I have no strong opinion about the service. I experienced this during the last month.,Neutral
+828,42,Prefer not to say,Customer Support,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+829,55,Male,Hospitality,"The experience was worse than expected. Very unhappy. Overall, I appreciate the experience.",Negative
+830,24,Female,Hospitality,The staff provided the information I requested. This feedback is about the service I received.,Neutral
+831,46,Female,Healthcare,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+832,28,Prefer not to say,Sales,The service was average and met my basic expectations. I experienced this during the last month.,Neutral
+833,36,Prefer not to say,Sales,"The team was friendly, professional, and supportive. This feedback is about the service I received.",Positive
+834,53,Prefer not to say,Sales,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+835,56,Female,IT,The service was excellent and the staff were very helpful. This feedback is about the service I received.,Positive
+836,31,Prefer not to say,Hospitality,I am disappointed with the quality and overall experience. I am sharing my honest feedback.,Negative
+837,44,Prefer not to say,IT,The staff provided the information I requested. This is based on my recent visit.,Neutral
+838,57,Female,Sales,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+839,53,Female,Hospitality,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+840,22,Female,Customer Support,Terrible support. I would not recommend this service.,Negative
+841,39,Female,Sales,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+842,36,Prefer not to say,Customer Support,"The product is difficult to use and does not work properly. Overall, I appreciate the experience.",Negative
+843,46,Female,IT,The staff provided the information I requested. I experienced this during the last month.,Neutral
+844,54,Prefer not to say,Education,The experience was worse than expected. Very unhappy. This is based on my recent visit.,Negative
+845,18,Female,Sales,The quality was neither good nor bad. This is based on my recent visit.,Neutral
+846,41,Male,Hospitality,The team was rude and did not solve my problem. I am sharing my honest feedback.,Negative
+847,46,Female,Education,Bad quality and poor value for money. I experienced this during the last month.,Negative
+848,59,Prefer not to say,Customer Support,I am disappointed with the quality and overall experience. This is based on my recent visit.,Negative
+849,30,Female,Hospitality,The product has standard features and performs as described. This feedback is about the service I received.,Neutral
+850,22,Male,IT,"The experience was okay, with some good and some average points.",Neutral
+851,43,Prefer not to say,Sales,The experience was worse than expected. Very unhappy. This feedback is about the service I received.,Negative
+852,52,Prefer not to say,Healthcare,The service is acceptable but could be improved. I am sharing my honest feedback.,Neutral
+853,43,Male,IT,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+854,47,Prefer not to say,IT,Terrible support. I would not recommend this service. This is based on my recent visit.,Negative
+855,18,Prefer not to say,Sales,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+856,28,Prefer not to say,Sales,I used the product for a short time and have no further comments.,Neutral
+857,54,Prefer not to say,Sales,"Great experience, everything was smooth and well organized. This feedback is about the service I received.",Positive
+858,20,Male,Healthcare,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+859,32,Male,Hospitality,Amazing support and quick response. I would recommend it. I am sharing my honest feedback.,Positive
+860,48,Female,Customer Support,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+861,51,Prefer not to say,Education,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+862,52,Prefer not to say,Sales,I have no strong opinion about the service. This feedback is about the service I received.,Neutral
+863,55,Prefer not to say,Customer Support,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+864,51,Female,Education,The team was rude and did not solve my problem. This is based on my recent visit.,Negative
+865,48,Prefer not to say,Customer Support,The staff provided the information I requested. I experienced this during the last month.,Neutral
+866,28,Male,Customer Support,"The process was slow, confusing, and badly organized. I experienced this during the last month.",Negative
+867,27,Male,Sales,Terrible support. I would not recommend this service. This is based on my recent visit.,Negative
+868,32,Female,Education,I am very satisfied with the quality and overall experience.,Positive
+869,48,Female,Sales,Bad quality and poor value for money.,Negative
+870,33,Male,Sales,"The team was rude and did not solve my problem. Overall, I appreciate the experience.",Negative
+871,58,Prefer not to say,Customer Support,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+872,28,Female,Sales,"The product has standard features and performs as described. Overall, I appreciate the experience.",Neutral
+873,54,Prefer not to say,Customer Support,The team was rude and did not solve my problem. This feedback is about the service I received.,Negative
+874,31,Female,IT,"I have no strong opinion about the service. Overall, I appreciate the experience.",Neutral
+875,32,Female,IT,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+876,57,Prefer not to say,IT,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+877,56,Prefer not to say,Customer Support,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+878,24,Male,Sales,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+879,44,Male,IT,I am dissatisfied because the response was very late.,Negative
+880,56,Male,IT,Good quality and excellent value for money. This feedback is about the service I received.,Positive
+881,48,Prefer not to say,Sales,"I am disappointed with the quality and overall experience. Overall, I appreciate the experience.",Negative
+882,59,Female,IT,"The service is acceptable but could be improved. Overall, I appreciate the experience.",Neutral
+883,51,Female,Sales,The service was excellent and the staff were very helpful.,Positive
+884,40,Prefer not to say,Hospitality,The experience was normal and nothing unusual happened. I experienced this during the last month.,Neutral
+885,45,Male,Education,"I used the product for a short time and have no further comments. Overall, I appreciate the experience.",Neutral
+886,36,Prefer not to say,IT,"The product is difficult to use and does not work properly. Overall, I appreciate the experience.",Negative
+887,18,Prefer not to say,IT,"The product is useful, reliable, and easy to use. Overall, I appreciate the experience.",Positive
+888,59,Male,Hospitality,The service was excellent and the staff were very helpful. I experienced this during the last month.,Positive
+889,24,Male,Healthcare,The quality was neither good nor bad. I am sharing my honest feedback.,Neutral
+890,52,Female,IT,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+891,43,Male,Healthcare,Amazing support and quick response. I would recommend it.,Positive
+892,29,Female,IT,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+893,54,Female,Hospitality,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+894,25,Prefer not to say,Sales,"Great experience, everything was smooth and well organized.",Positive
+895,31,Prefer not to say,Healthcare,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+896,21,Male,Healthcare,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+897,27,Female,IT,"The service was average and met my basic expectations. Overall, I appreciate the experience.",Neutral
+898,32,Female,Customer Support,I am very satisfied with the quality and overall experience. I am sharing my honest feedback.,Positive
+899,57,Prefer not to say,IT,The team was rude and did not solve my problem. I experienced this during the last month.,Negative
+900,29,Prefer not to say,Healthcare,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+901,51,Female,Sales,"The product is useful, reliable, and easy to use.",Positive
+902,51,Prefer not to say,Sales,The experience exceeded my expectations. Very happy. This feedback is about the service I received.,Positive
+903,33,Prefer not to say,Customer Support,The service was poor and the staff were not helpful. I am sharing my honest feedback.,Negative
+904,43,Female,Hospitality,"The experience was okay, with some good and some average points. I am sharing my honest feedback.",Neutral
+905,51,Male,Hospitality,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+906,36,Prefer not to say,IT,I am disappointed with the quality and overall experience. This feedback is about the service I received.,Negative
+907,35,Male,IT,The staff provided the information I requested. I am sharing my honest feedback.,Neutral
+908,54,Male,Education,The experience was normal and nothing unusual happened. I experienced this during the last month.,Neutral
+909,53,Male,IT,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+910,34,Prefer not to say,IT,I am very satisfied with the quality and overall experience. This feedback is about the service I received.,Positive
+911,54,Female,Sales,Good quality and excellent value for money. I experienced this during the last month.,Positive
+912,47,Prefer not to say,Customer Support,Bad quality and poor value for money.,Negative
+913,42,Prefer not to say,Sales,"Terrible support. I would not recommend this service. Overall, I appreciate the experience.",Negative
+914,44,Female,IT,The product is difficult to use and does not work properly. I am sharing my honest feedback.,Negative
+915,36,Male,Healthcare,Terrible support. I would not recommend this service. This is based on my recent visit.,Negative
+916,53,Male,Healthcare,"The facilities were dirty and the experience was frustrating. Overall, I appreciate the experience.",Negative
+917,35,Male,Hospitality,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+918,30,Male,Hospitality,The product is difficult to use and does not work properly. I experienced this during the last month.,Negative
+919,32,Male,Sales,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+920,24,Male,Customer Support,The staff provided the information I requested. This is based on my recent visit.,Neutral
+921,18,Prefer not to say,Customer Support,Bad quality and poor value for money. This feedback is about the service I received.,Negative
+922,38,Female,IT,The staff provided the information I requested. This feedback is about the service I received.,Neutral
+923,50,Female,Healthcare,The experience was normal and nothing unusual happened. This is based on my recent visit.,Neutral
+924,21,Prefer not to say,Healthcare,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+925,50,Female,Healthcare,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+926,25,Prefer not to say,IT,The product has standard features and performs as described. I experienced this during the last month.,Neutral
+927,31,Female,IT,"The service was poor and the staff were not helpful. Overall, I appreciate the experience.",Negative
+928,34,Male,IT,The facilities were clean and the experience was wonderful. This feedback is about the service I received.,Positive
+929,57,Female,Education,Amazing support and quick response. I would recommend it. I experienced this during the last month.,Positive
+930,44,Prefer not to say,Education,"The team was friendly, professional, and supportive. This is based on my recent visit.",Positive
+931,46,Male,IT,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+932,32,Male,Hospitality,The experience exceeded my expectations. Very happy.,Positive
+933,45,Female,Sales,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+934,18,Male,Healthcare,"Great experience, everything was smooth and well organized. I experienced this during the last month.",Positive
+935,38,Female,Education,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+936,43,Male,Hospitality,"The experience exceeded my expectations. Very happy. Overall, I appreciate the experience.",Positive
+937,48,Prefer not to say,Customer Support,"The product is useful, reliable, and easy to use. I am sharing my honest feedback.",Positive
+938,41,Female,IT,The facilities were clean and the experience was wonderful. I am sharing my honest feedback.,Positive
+939,19,Female,Customer Support,Terrible support. I would not recommend this service. I am sharing my honest feedback.,Negative
+940,54,Prefer not to say,Hospitality,The experience exceeded my expectations. Very happy. This is based on my recent visit.,Positive
+941,40,Female,Hospitality,"The process was slow, confusing, and badly organized. I am sharing my honest feedback.",Negative
+942,42,Prefer not to say,Education,"Bad quality and poor value for money. Overall, I appreciate the experience.",Negative
+943,58,Female,Healthcare,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+944,22,Male,Sales,The experience was worse than expected. Very unhappy. I experienced this during the last month.,Negative
+945,59,Female,Hospitality,The facilities were clean and the experience was wonderful. I am sharing my honest feedback.,Positive
+946,46,Female,Hospitality,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+947,28,Male,Customer Support,Bad quality and poor value for money. I experienced this during the last month.,Negative
+948,34,Prefer not to say,Hospitality,"The product is useful, reliable, and easy to use.",Positive
+949,43,Male,Customer Support,The product is difficult to use and does not work properly. This is based on my recent visit.,Negative
+950,21,Male,Healthcare,Good quality and excellent value for money. This feedback is about the service I received.,Positive
+951,34,Prefer not to say,Sales,"I am disappointed with the quality and overall experience. Overall, I appreciate the experience.",Negative
+952,32,Male,Hospitality,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+953,51,Male,Customer Support,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+954,48,Female,IT,The facilities were clean and the experience was wonderful. I am sharing my honest feedback.,Positive
+955,26,Prefer not to say,IT,The service is acceptable but could be improved. I experienced this during the last month.,Neutral
+956,58,Prefer not to say,Hospitality,The experience exceeded my expectations. Very happy. I experienced this during the last month.,Positive
+957,58,Prefer not to say,IT,The quality was neither good nor bad. This feedback is about the service I received.,Neutral
+958,52,Male,Customer Support,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+959,34,Male,Education,The facilities were clean and the experience was wonderful. I experienced this during the last month.,Positive
+960,40,Female,Healthcare,I love the service because it is fast and convenient. This is based on my recent visit.,Positive
+961,37,Male,Healthcare,Bad quality and poor value for money. I experienced this during the last month.,Negative
+962,18,Prefer not to say,Education,The experience was worse than expected. Very unhappy. This is based on my recent visit.,Negative
+963,43,Male,Sales,I love the service because it is fast and convenient. I experienced this during the last month.,Positive
+964,32,Female,Customer Support,The team was rude and did not solve my problem. I experienced this during the last month.,Negative
+965,57,Prefer not to say,Hospitality,"The product is useful, reliable, and easy to use. This feedback is about the service I received.",Positive
+966,44,Male,Customer Support,I love the service because it is fast and convenient. I am sharing my honest feedback.,Positive
+967,58,Female,IT,"Amazing support and quick response. I would recommend it. Overall, I appreciate the experience.",Positive
+968,30,Female,Customer Support,The experience was worse than expected. Very unhappy. I experienced this during the last month.,Negative
+969,29,Male,Education,"I love the service because it is fast and convenient. Overall, I appreciate the experience.",Positive
+970,18,Male,Customer Support,Good quality and excellent value for money.,Positive
+971,39,Female,Education,Good quality and excellent value for money. This is based on my recent visit.,Positive
+972,47,Prefer not to say,Customer Support,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+973,35,Female,Customer Support,"Great experience, everything was smooth and well organized. Overall, I appreciate the experience.",Positive
+974,34,Female,Customer Support,"The process was slow, confusing, and badly organized. This is based on my recent visit.",Negative
+975,46,Male,Hospitality,"The product is useful, reliable, and easy to use. I experienced this during the last month.",Positive
+976,24,Prefer not to say,Hospitality,The process was completed within the expected time. I experienced this during the last month.,Neutral
+977,37,Female,Sales,The experience was normal and nothing unusual happened. I experienced this during the last month.,Neutral
+978,53,Prefer not to say,Customer Support,The service was poor and the staff were not helpful.,Negative
+979,41,Male,Hospitality,Amazing support and quick response. I would recommend it. This is based on my recent visit.,Positive
+980,58,Female,Education,I am very satisfied with the quality and overall experience. This is based on my recent visit.,Positive
+981,25,Female,Sales,Amazing support and quick response. I would recommend it. This feedback is about the service I received.,Positive
+982,48,Prefer not to say,IT,The service was excellent and the staff were very helpful. This feedback is about the service I received.,Positive
+983,28,Female,Customer Support,I am very satisfied with the quality and overall experience. This is based on my recent visit.,Positive
+984,21,Male,Education,The facilities were dirty and the experience was frustrating.,Negative
+985,26,Female,Sales,"I am dissatisfied because the response was very late. Overall, I appreciate the experience.",Negative
+986,40,Female,Hospitality,I love the service because it is fast and convenient.,Positive
+987,26,Female,Customer Support,"The team was friendly, professional, and supportive. I am sharing my honest feedback.",Positive
+988,36,Prefer not to say,Hospitality,Bad quality and poor value for money. This feedback is about the service I received.,Negative
+989,52,Female,Education,The experience was worse than expected. Very unhappy. This is based on my recent visit.,Negative
+990,53,Male,Customer Support,Terrible support. I would not recommend this service. This feedback is about the service I received.,Negative
+991,34,Prefer not to say,Education,Bad quality and poor value for money. I am sharing my honest feedback.,Negative
+992,29,Male,IT,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+993,38,Prefer not to say,Customer Support,I used the product for a short time and have no further comments. This is based on my recent visit.,Neutral
+994,30,Prefer not to say,Hospitality,I am dissatisfied because the response was very late. I experienced this during the last month.,Negative
+995,57,Female,Education,I am dissatisfied because the response was very late. This is based on my recent visit.,Negative
+996,24,Prefer not to say,Hospitality,"The facilities were clean and the experience was wonderful. Overall, I appreciate the experience.",Positive
+997,20,Male,Customer Support,"Great experience, everything was smooth and well organized. This is based on my recent visit.",Positive
+998,54,Prefer not to say,Healthcare,"I am disappointed with the quality and overall experience. Overall, I appreciate the experience.",Negative
+999,55,Female,Customer Support,I am dissatisfied because the response was very late. This feedback is about the service I received.,Negative
+1000,22,Male,Sales,The experience exceeded my expectations. Very happy.,Positive
