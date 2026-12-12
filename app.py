@@ -1,3 +1,4 @@
+import io
 import os
 import re
 import joblib
@@ -101,6 +102,29 @@ def is_text_dtype(s: pd.Series) -> bool:
     return s.dtype == object or pd.api.types.is_string_dtype(s)
 
 
+SUPPORTED_TYPES = ["csv", "xlsx", "xls", "json", "txt", "tsv"]
+
+
+def read_uploaded_file(file, sheet_name=None) -> pd.DataFrame:
+    name = file.name.lower()
+    file.seek(0)
+    if name.endswith(".csv"):
+        try:
+            return pd.read_csv(file)
+        except UnicodeDecodeError:
+            file.seek(0)
+            return pd.read_csv(file, encoding="latin-1")
+    if name.endswith((".tsv", ".txt")):
+        return pd.read_csv(file, sep=None, engine="python")
+    if name.endswith(".xlsx"):
+        return pd.read_excel(file, sheet_name=sheet_name or 0, engine="openpyxl")
+    if name.endswith(".xls"):
+        return pd.read_excel(file, sheet_name=sheet_name or 0, engine="xlrd")
+    if name.endswith(".json"):
+        return pd.read_json(file)
+    raise ValueError("Unsupported file type")
+
+
 st.sidebar.header("Settings & Upload")
 
 vectorizer, clf, ml_ready = load_ml_bundle()
@@ -110,20 +134,33 @@ classifier_mode = st.sidebar.radio("Classification method", options=mode_options
 if not ml_ready:
     st.sidebar.warning("`sentiment_model.joblib` not found; using Keyword Rules.")
 
-uploaded_file = st.sidebar.file_uploader("Upload survey CSV file", type=["csv"])
+uploaded_file = st.sidebar.file_uploader(
+    "Upload survey file (CSV, Excel, JSON, TSV)", type=SUPPORTED_TYPES
+)
 
 if uploaded_file is None:
-    st.info("Upload a CSV file from the sidebar to generate the report.")
+    st.info("Upload a file from the sidebar to generate the report.")
     st.stop()
 
+sheet_name = None
+if uploaded_file.name.lower().endswith((".xlsx", ".xls")):
+    try:
+        engine = "openpyxl" if uploaded_file.name.lower().endswith(".xlsx") else "xlrd"
+        sheets = pd.ExcelFile(uploaded_file, engine=engine).sheet_names
+        if len(sheets) > 1:
+            sheet_name = st.sidebar.selectbox("Excel sheet", sheets)
+    except Exception as exc:
+        st.error(f"Error reading Excel file: {exc}")
+        st.stop()
+
 try:
-    df = pd.read_csv(uploaded_file)
+    df = read_uploaded_file(uploaded_file, sheet_name)
 except Exception as exc:
-    st.error(f"Error reading CSV: {exc}")
+    st.error(f"Error reading file: {exc}")
     st.stop()
 
 if df.empty:
-    st.error("Uploaded CSV is empty.")
+    st.error("Uploaded file is empty.")
     st.stop()
 
 df.columns = [str(c).strip() for c in df.columns]
@@ -210,9 +247,20 @@ selected_sentiments = st.multiselect(
 filtered = df[df["Sentiment"].isin(selected_sentiments)]
 st.dataframe(filtered, use_container_width=True)
 
-st.download_button(
-    "⬇️ Download Classified CSV",
+d1, d2 = st.columns(2)
+d1.download_button(
+    "⬇️ Download CSV",
     data=filtered.to_csv(index=False).encode("utf-8"),
     file_name="classified_survey_report.csv",
     mime="text/csv",
+)
+
+buf = io.BytesIO()
+with pd.ExcelWriter(buf, engine="openpyxl") as writer:
+    filtered.to_excel(writer, index=False, sheet_name="Report")
+d2.download_button(
+    "⬇️ Download Excel",
+    data=buf.getvalue(),
+    file_name="classified_survey_report.xlsx",
+    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
 )
